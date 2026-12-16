@@ -1423,8 +1423,8 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
-        "动作片",
         "喜剧片",
+        "动作片",
         "爱情片",
         "科幻片",
         "恐怖片",
@@ -1660,8 +1660,8 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
-        "动作片",
         "喜剧片",
+        "动作片",
         "爱情片",
         "科幻片",
         "恐怖片",
@@ -1869,8 +1869,8 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
-        "电影片",
         "动作片",
+        "电影片",
         "喜剧片",
         "科幻片",
         "恐怖片",
@@ -2020,9 +2020,9 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
+        "爱情片",
         "动作片",
         "喜剧片",
-        "爱情片",
         "科幻片",
         "恐怖片",
         "剧情片",
@@ -2061,9 +2061,9 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
+        "爱情片",
         "动作片",
         "喜剧片",
-        "爱情片",
         "科幻片",
         "恐怖片",
         "剧情片",
@@ -2272,8 +2272,8 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
-        "综艺",
         "动漫",
+        "综艺",
         "伦理片",
         "动作片",
         "喜剧片",
@@ -2365,9 +2365,9 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
+        "爱情片",
         "动作片",
         "喜剧片",
-        "爱情片",
         "科幻片",
         "恐怖片",
         "剧情片",
@@ -2406,9 +2406,9 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
+        "爱情片",
         "动作片",
         "喜剧片",
-        "爱情片",
         "科幻片",
         "恐怖片",
         "剧情片",
@@ -2653,9 +2653,9 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
+        "爱情片",
         "动作片",
         "喜剧片",
-        "爱情片",
         "科幻片",
         "恐怖片",
         "剧情片",
@@ -2993,6 +2993,9 @@
     "home_site": "api_juliang_live",
     "home_note": "FongMi shows sites[0] as the home page; placed fastest richest site first",
     "categories_ordered_by_measured_size": 47,
-    "ordering_note": "first tab = fullest category by measured item count"
+    "ordering_note": "first tab = fullest category by measured item count",
+    "anchored_first_tab": 10,
+    "anchor_note": "first tab = category whose FIRST item was verified to download real media bytes",
+    "home_first_tab": "电影"
   }
 }
