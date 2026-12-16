@@ -10,13 +10,13 @@
       "quickSearch": 1,
       "changeable": 1,
       "categories": [
+        "伦理片",
         "电影",
         "欧美剧",
         "香港剧",
         "韩剧",
         "日剧",
         "马泰剧",
-        "伦理片",
         "动作片",
         "爱情片",
         "喜剧片",
@@ -3253,7 +3253,7 @@
     "ordering_note": "first tab = fullest category by measured item count",
     "anchored_first_tab": 10,
     "anchor_note": "first tab = category whose FIRST item was verified to download real media bytes",
-    "home_first_tab": "电影",
+    "home_first_tab": "lunlipian (20 items; movie tab had only 1)",
     "recovered_sites_added": 7,
     "home_changed": "juliang returned 404 intermittently; replaced with hhzyapi_com"
   }
