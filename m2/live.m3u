@@ -1,12 +1,134 @@
 #EXTM3U
-#EXTINF:-1 group-title="🔞 亚洲成人台",ช่อง AsianCrush
-https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="🔞 亚洲成人台",Little Asians HD
-http://03eed059.ottolok.net/iptv/8APCR5PZS8WVK4/6230/index.m3u8
-#EXTINF:-1 group-title="✅ 日本·中文可播",EroLuxe Japanese
+#EXTINF:-1 group-title="🔞 亚洲成人台",EroLuxe Japanese
 http://3.troya.info:34000/ch2905/mono.m3u8?token=heinz.ogbVBXoFY8fjmZpvG16zecEDJ5Bt2boz8Fezr5ZQmAD4kKzbigObGLI1iy-xdkoY
-#EXTINF:-1 group-title="✅ 日本·中文可播",EroLuxe Asian
+#EXTINF:-1 group-title="🔞 亚洲成人台",EroLuxe Asian
 http://3.troya.info:34000/ch2955/mono.m3u8?token=heinz.ogbVBXoFY8fjmZpvG16zeV9oHHKNCWCQoM_IFp8FEGyEX_--TXqvXlOyAcxZ1JyB
+#EXTINF:-1 group-title="🇨🇳 中文台",CCTV-4中文国际伴音
+https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8
+#EXTINF:-1 group-title="🇨🇳 中文台",CCTV-4中文国际欧洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8
+#EXTINF:-1 group-title="🇨🇳 中文台",中央广播电台台湾之音 RTI
+https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
+#EXTINF:-1 group-title="🇨🇳 中文台",CCTV-4中文国际美洲伴音
+https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
+#EXTINF:-1 group-title="🇨🇳 中文台",美国之音中文 VOA Chinese
+https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇳 中文台",Needs Radio 全球華語廣播網
+https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
+#EXTINF:-1 group-title="🇨🇳 中文台",香港電台第六台
+https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/index_64_a.m3u8
+#EXTINF:-1 group-title="🇨🇳 中文台",香港電台第三台
+https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง AsianCrush
+https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง NHK World Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 代替 テレ朝系
+https://ssai-variants.streaks.jp/v5/tver-simul-tx/035622a82bcb46bc8e41ca5351f95a00/3887c96991ce4ae1bec43ea19f24c4d5/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-177-8159/0f5f5883-a6c1-4cd1-a4c6-0f0a14c9e49b/0.m3u8?pdt=-11501&session=0f5f5883-a6c1-4cd1-a4c6-0f0a14c9e49b&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoidHgtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTExNTAxIn0.ENL1yqihdtixoLM2vqtt9oZ3caukXFFuLBwGeXXwUH0
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 代替 テレ朝系 (备用)
+https://ssai-variants.streaks.jp/v5/tver-simul-ex/498c4512f66846f1b0a5a3320ee035c3/ce98cb0b48994b50a76dba08ea894e24/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-175-8158/b92b4043-6632-4d74-b9c7-d8444a4eb355/0.m3u8?pdt=-16847&session=b92b4043-6632-4d74-b9c7-d8444a4eb355&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoiZXgtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTE2ODQ3In0.LmScKQAVVQYt76GM-z64D8Py0KfYRz-3H5zc6GDcBj0
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง フジテレビ系
+https://ssai-variants.streaks.jp/v5/tver-simul-cx/a78ebf1910144ba287907ec691bdc863/4817bf371f214463a3609e17a365f098/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-178-7884/2d0e62ec-afcb-4689-a1f0-d17fb79b5562/0.m3u8?pdt=-6627&session=2d0e62ec-afcb-4689-a1f0-d17fb79b5562&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoiY3gtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTY2MjcifQ.rGchZoAv-VWLdrkowF0VYMb-geWaK_ZcFhYhXb5HolM
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง CGNTV Japan
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง Gaki no Tsukai
+https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง Shop Channel Japan
+https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง GSTV
+https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง QVC
+https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง キャンプ・アウトドア
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง GOLF LIFE
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 今日のごはんなに?
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 観るたび
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง ペットTV
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 東海ロキポ
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",台视新闻
+http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8?blog.ntnas.top
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง TVBS Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",台视新闻 (备用)
+http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",东森美洲
+http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",民视新闻
+http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง TEZUKA PRO
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[伊朗]Payam Javan TV
+https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/chunklist_w1355976606.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Payam Javan TV (720p)
+https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",有线新闻台
+http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",有线新闻台 (备用)
+http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",有线新闻台 (备用) 2
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",NHK WORLD - JAPAN HD
+http://khano.nng.cloudns.us/live/m3u8/ns/29fe33a8dc20fa3.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",NHK World-Japan
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",EWTN Asia-Pacific (720p) [Not 24/7]
+https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物3
+http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物4
+http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物2
+http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物1
+http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",CRI中文环球广播
+http://sk.cri.cn/hyhq.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ChannelNewsAsia
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง FASHIONPLUS
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 丸ごと北海道
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 丸ごと九州
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง ぴあ落語ざんまい
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Rouge TV (Switzerland)
+https://edge14.vedge.infomaniak.com/livecast/event.stream/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Rouge TV
+https://event.vedge.infomaniak.com/livecast/event.stream/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Warner TV Asia (720p)
+https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Radio Javan TV (1080p)
+https://rjtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",台视新闻 (备用) 2
+http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",民视新闻 (备用)
+http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",东森美洲2
+http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/295_144.png" group-title="📰 News",Channel News Asia • INT
+https://mediacorp-nca-prod-videos-bclive.akamaized.net/6379472319112/ap-southeast-1/6057994443001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGE2ODB1LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjA1Nzk5NDQ0MzAwMSIsImVobiI6Im1lZGlhY29ycC1uY2EtcHJvZC12aWRlb3MtYmNsaXZlLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYwNTc5OTQ0NDMwMDEiXSwianRpIjoiNjM3OTQ3MjMxOTExMiJ9.Cw77amOc6efNO32Sw9nD0SOhjQUc5ewKN8ZWJOPt15Y/playlist-hls.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",AsiaFM亚洲音乐台(新)
+https://live.xmcdn.com/live/764/64.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",History Asia (720p)
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",NHK WORLD RADIO 日本国际广播
+https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media2/index.m3u8
+#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ABP News (Asia)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-abpnews-xiaomi/playlist.m3u8
 #EXTINF:-1 group-title="✅ 已实测可播",Brazzers
 http://193.239.186.231/BRAZZERS/index.m3u8
 #EXTINF:-1 group-title="✅ 已实测可播",Playboy TV 备用
@@ -143,84 +265,6 @@ https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-RU/dorce
 http://3.troya.info:34000/ch797/mono.m3u8?token=heinz.ogbVBXoFY8fjmZpvG16zebKJUN22hqYeXxWu9aDrl2rpdg8fFC-y0EDDPcksaaBx
 #EXTINF:-1 group-title="◐ 分片可下",Pornbox Jesh By Jesh
 http://3.troya.info:34000/ch375/mono.m3u8?token=heinz.ogbVBXoFY8fjmZpvG16zeRxpe7IDbE4Zeu3sc8aQ7K-Hup5WVkhouCWCoy_t0X5Q
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง NHK World Japan
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 代替 テレ朝系
-https://ssai-variants.streaks.jp/v5/tver-simul-tx/035622a82bcb46bc8e41ca5351f95a00/3887c96991ce4ae1bec43ea19f24c4d5/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-177-8159/0f5f5883-a6c1-4cd1-a4c6-0f0a14c9e49b/0.m3u8?pdt=-11501&session=0f5f5883-a6c1-4cd1-a4c6-0f0a14c9e49b&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoidHgtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTExNTAxIn0.ENL1yqihdtixoLM2vqtt9oZ3caukXFFuLBwGeXXwUH0
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 代替 テレ朝系
-https://ssai-variants.streaks.jp/v5/tver-simul-ex/498c4512f66846f1b0a5a3320ee035c3/ce98cb0b48994b50a76dba08ea894e24/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-175-8158/b92b4043-6632-4d74-b9c7-d8444a4eb355/0.m3u8?pdt=-16847&session=b92b4043-6632-4d74-b9c7-d8444a4eb355&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoiZXgtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTE2ODQ3In0.LmScKQAVVQYt76GM-z64D8Py0KfYRz-3H5zc6GDcBj0
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง フジテレビ系
-https://ssai-variants.streaks.jp/v5/tver-simul-cx/a78ebf1910144ba287907ec691bdc863/4817bf371f214463a3609e17a365f098/manifest/13df2e5de86b5ff0c5c3522d82e73a5fbf55aac1/pro-mt-178-7884/2d0e62ec-afcb-4689-a1f0-d17fb79b5562/0.m3u8?pdt=-6627&session=2d0e62ec-afcb-4689-a1f0-d17fb79b5562&vt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlZGdlIjoiY3gtbGl2ZS1jZG4udHZlci5qcCIsIm9mZnNldCI6OSwicGR0IjoiLTY2MjcifQ.rGchZoAv-VWLdrkowF0VYMb-geWaK_ZcFhYhXb5HolM
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง CGNTV Japan
-https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง Gaki no Tsukai
-https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง Shop Channel Japan
-https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง GSTV
-https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง QVC
-https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง キャンプ・アウトドア
-https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง GOLF LIFE
-https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 今日のごはんなに?
-https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 観るたび
-https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง ペットTV
-https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง 東海ロキポ
-https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",台视新闻
-http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8?blog.ntnas.top
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",东森超视
-http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง TVBS Asia
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",台视新闻
-http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",东森美洲
-http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",民视新闻
-http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ช่อง TEZUKA PRO
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[伊朗]Payam Javan TV
-https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/chunklist_w1355976606.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Payam Javan TV (720p)
-https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Beautiful Life TV
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",有线新闻台
-http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",有线新闻台
-http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",有线新闻台
-http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",NHK WORLD - JAPAN HD
-http://khano.nng.cloudns.us/live/m3u8/ns/29fe33a8dc20fa3.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",NHK World-Japan
-https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",EWTN Asia-Pacific (720p) [Not 24/7]
-https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物3
-http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物4
-http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物2
-http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",[日本]日本购物1
-http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",CRI中文环球广播
-http://sk.cri.cn/hyhq.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",ChannelNewsAsia
-http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 group-title="🇯🇵 日本·台湾台",Japan HDV
-http://03eed059.ottolok.net/iptv/8APCR5PZS8WVK4/6225/index.m3u8
 #EXTINF:-1 group-title="◌ 清单正常（网络受限）",EroXXX HD
 http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="◌ 清单正常（网络受限）",AdultIPTV MILF 备用
@@ -311,6 +355,10 @@ https://live.mycamtv.com/bigtits.m3u8
 https://live.mycamtv.com/medium.m3u8
 #EXTINF:-1 group-title="◌ 清单正常（网络受限）",MyCamTV White
 https://live.mycamtv.com/white.m3u8
+#EXTINF:-1 group-title="✖ 未能连接",Little Asians HD
+http://03eed059.ottolok.net/iptv/8APCR5PZS8WVK4/6230/index.m3u8
+#EXTINF:-1 group-title="✖ 未能连接",Japan HDV
+http://03eed059.ottolok.net/iptv/8APCR5PZS8WVK4/6225/index.m3u8
 #EXTINF:-1 group-title="✖ 未能连接",Brazzers Russia
 http://e9d72880.megatv.fun/iptv/W3PLF7YX827A3SN2PX8UKD8M/910/index.m3u8
 #EXTINF:-1 group-title="✖ 未能连接",日本成人 HDV
@@ -319,7 +367,7 @@ http://e9d72880.megatv.fun/iptv/W3PLF7YX827A3SN2PX8UKD8M/6225/index.m3u8
 http://e9d72880.megatv.fun/iptv/W3PLF7YX827A3SN2PX8UKD8M/6230/index.m3u8
 #EXTINF:-1 group-title="✖ 未能连接",AdultIPTV.net Big Tits
 https://live.redtraffic.net/bigtits.m3u8
-#EXTINF:-1 group-title="✖ 未能连接",AdultIPTV Cuckold
+#EXTINF:-1 group-title="✖ 未能连接",AdultIPTV Cuckold (备用)
 https://live.redtraffic.net/cuckold.m3u8
 #EXTINF:-1 group-title="✖ 未能连接",AdultIPTV Blowjob
 https://live.redtraffic.net/blowjob.m3u8
