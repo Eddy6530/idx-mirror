@@ -1618,7 +1618,8 @@
         "预告片",
         "短剧",
         "动画片",
-        "AI漫剧"
+        "AI漫剧",
+        "港台综艺"
       ],
       "indexs": 187
     },
@@ -1902,7 +1903,8 @@
         "港台动漫",
         "海外动漫",
         "伦理片",
-        "电影解说"
+        "电影解说",
+        "港台综艺"
       ],
       "indexs": 52
     },
@@ -3380,6 +3382,7 @@
     "category_whitelist_applied": 68,
     "category_source": "per-class live probe: 2776 classes tested, 2454 non-empty",
     "category_note": "categories = non-empty classes in API order (first tab never blank) + home typeNames",
-    "schema_cleaned": "removed non-schema key: filterable (68 sites)"
+    "schema_cleaned": "removed non-schema key: filterable (0 sites)",
+    "home_lossless_fix": "appended 2 home typeNames"
   }
 }
