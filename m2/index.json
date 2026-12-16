@@ -116,19 +116,6 @@
       "indexs": 217
     },
     {
-      "key": "360zyzz_com",
-      "name": "360zyzz.com",
-      "api": "https://360zyzz.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 97
-    },
-    {
       "key": "360zy_tv",
       "name": "360资源 新版",
       "api": "https://360zy.tv/api.php/provide/vod",
@@ -273,31 +260,6 @@
       "key": "cfkua.wokaotianshi.eu.org_5",
       "name": "豪华资源网采集接口地址",
       "api": "https://cfkua.wokaotianshi.eu.org/https://hhzyapi.com/api.php/provide/vod",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 0
-    },
-    {
-      "key": "in_donw_work",
-      "name": "DONW影视",
-      "api": "https://in.donw.work/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 230
-    },
-    {
-      "key": "tyyszyapi.com",
-      "name": "tyyszyapi.com",
-      "api": "https://tyyszyapi.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -917,7 +879,7 @@
     "pushed": true,
     "remote_url": "https://raw.githubusercontent.com/Eddy6530/idx-mirror/main/m2/index.json",
     "live_verified": 132,
-    "site_count": 71,
+    "site_count": 68,
     "validated_increment_added": 84,
     "last_validated_batch": 30,
     "page4_validated_added": 10,
@@ -946,6 +908,12 @@
     "removed_after_recheck": [
       "ikunzy_net"
     ],
-    "rechecked_at": "2026-12-17T04:15:00+08:00"
+    "rechecked_at": "2026-12-17T04:40:00+08:00",
+    "removed_flaky": [
+      "360zyzz_com",
+      "in_donw_work",
+      "tyyszyapi.com"
+    ],
+    "verification": "each kept site passed full chain (list+detail+play+first media segment) at least once; flaky ones dropped"
   }
 }
