@@ -27,9 +27,9 @@
       "indexs": 36
     },
     {
-      "key": "jyzyapi.com_2",
-      "name": "金鹰资源",
-      "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "key": "jyzyapi.com",
+      "name": "jyzyapi.com",
+      "api": "https://jyzyapi.com/provide/vod",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -37,57 +37,6 @@
       "filterable": 1,
       "categories": [],
       "indexs": 0
-    },
-    {
-      "key": "bf_xoxowin86cisyap_com",
-      "name": "bf.xoxowin86cisyap.com",
-      "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 47
-    },
-    {
-      "key": "yytv1_cc",
-      "name": "YYTV资源",
-      "api": "https://yytv1.cc/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 191
-    },
-    {
-      "key": "176_113_70_199",
-      "name": "自改资源",
-      "api": "https://176.113.70.199/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 182
-    },
-    {
-      "key": "hongniuzy3.com",
-      "name": "🐂 红牛",
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 27
     },
     {
       "key": "jyzyapi_com",
@@ -103,6 +52,160 @@
       "indexs": 77
     },
     {
+      "key": "jyzyapi.com_2",
+      "name": "金鹰资源",
+      "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
+      "key": "yytv1_cc",
+      "name": "YYTV资源",
+      "api": "https://yytv1.cc/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 191
+    },
+    {
+      "key": "bf_xoxowin86cisyap_com",
+      "name": "bf.xoxowin86cisyap.com",
+      "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 47
+    },
+    {
+      "key": "360zy_com",
+      "name": "360zy.com",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 96
+    },
+    {
+      "key": "360zy_net",
+      "name": "360资源 备用2",
+      "api": "https://360zy.net/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 217
+    },
+    {
+      "key": "360zyzz_com",
+      "name": "360zyzz.com",
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 97
+    },
+    {
+      "key": "360zy_tv",
+      "name": "360资源 新版",
+      "api": "https://360zy.tv/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 192
+    },
+    {
+      "key": "176_113_70_199",
+      "name": "自改资源",
+      "api": "https://176.113.70.199/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 182
+    },
+    {
+      "key": "lebozy_com",
+      "name": "乐播资源 新版",
+      "api": "https://lebozy.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 222
+    },
+    {
+      "key": "huohuzy_com",
+      "name": "虎虎资源",
+      "api": "https://huohuzy.com/api.php/provide/vod/from/hhm3u8",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 208
+    },
+    {
+      "key": "hhzyapi_com",
+      "name": "hhzyapi.com",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 81
+    },
+    {
+      "key": "hongniuzy3.com",
+      "name": "🐂 红牛",
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 27
+    },
+    {
       "key": "jinyingzy_com",
       "name": "jinyingzy.com",
       "api": "https://jinyingzy.com/api.php/provide/vod",
@@ -116,9 +219,9 @@
       "indexs": 76
     },
     {
-      "key": "jyzyapi.com",
-      "name": "jyzyapi.com",
-      "api": "https://jyzyapi.com/provide/vod",
+      "key": "cfkua.wokaotianshi.eu.org_4",
+      "name": "红牛资源采集地址",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://www.hongniuzy2.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -126,6 +229,19 @@
       "filterable": 1,
       "categories": [],
       "indexs": 0
+    },
+    {
+      "key": "haohuaziyuan_com",
+      "name": "豪华资源 新版",
+      "api": "https://haohuaziyuan.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 220
     },
     {
       "key": "xifanys_com",
@@ -141,9 +257,47 @@
       "indexs": 228
     },
     {
+      "key": "ty_tyyszy5_com",
+      "name": "天涯资源备用",
+      "api": "https://ty.tyyszy5.com/api.php/provide/vod/json",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 146
+    },
+    {
       "key": "cfkua.wokaotianshi.eu.org_5",
       "name": "豪华资源网采集接口地址",
       "api": "https://cfkua.wokaotianshi.eu.org/https://hhzyapi.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
+      "key": "in_donw_work",
+      "name": "DONW影视",
+      "api": "https://in.donw.work/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 230
+    },
+    {
+      "key": "tyyszyapi.com",
+      "name": "tyyszyapi.com",
+      "api": "https://tyyszyapi.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -178,43 +332,6 @@
       "indexs": 0
     },
     {
-      "key": "jinyingzy.com",
-      "name": "config_open99.json",
-      "api": "https://jinyingzy.com/provide/vod/from/jinyingm3u8",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 0
-    },
-    {
-      "key": "ty_tyyszy5_com",
-      "name": "天涯资源备用",
-      "api": "https://ty.tyyszy5.com/api.php/provide/vod/json",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 146
-    },
-    {
-      "key": "cfkua.wokaotianshi.eu.org_4",
-      "name": "红牛资源采集地址",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://www.hongniuzy2.com/api.php/provide/vod",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 0
-    },
-    {
       "key": "api_guangsuapi_com",
       "name": "api.guangsuapi.com",
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
@@ -228,35 +345,9 @@
       "indexs": 75
     },
     {
-      "key": "bdzy2_com",
-      "name": "BD资源备用",
-      "api": "https://bdzy2.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 154
-    },
-    {
-      "key": "lzzyapi_com",
-      "name": "量子资源 备用",
-      "api": "https://lzzyapi.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 187
-    },
-    {
-      "key": "tyyszyapi.com",
-      "name": "tyyszyapi.com",
-      "api": "https://tyyszyapi.com/api.php/provide/vod",
+      "key": "cfkua.wokaotianshi.eu.org_2",
+      "name": "暴风资源网采集接口",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://bfzyapi.com/api.php/provide/vod",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -264,45 +355,6 @@
       "filterable": 1,
       "categories": [],
       "indexs": 0
-    },
-    {
-      "key": "ffzy_tv",
-      "name": "非凡资源",
-      "api": "http://www.ffzy.tv/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 130
-    },
-    {
-      "key": "ffzy3_tv",
-      "name": "非凡资源 备用",
-      "api": "http://ffzy3.tv/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 156
-    },
-    {
-      "key": "api_ffzyapi_com",
-      "name": "api.ffzyapi.com",
-      "api": "https://api.ffzyapi.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 89
     },
     {
       "key": "apibfzy_com",
@@ -318,9 +370,21 @@
       "indexs": 184
     },
     {
-      "key": "lzizy_net",
-      "name": "lzizy.net",
-      "api": "https://lzizy.net/api.php/provide/vod",
+      "key": "jinyingzy.com",
+      "name": "config_open99.json",
+      "api": "https://jinyingzy.com/provide/vod/from/jinyingm3u8",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
+      "key": "ffzy3_tv",
+      "name": "非凡资源 备用",
+      "api": "http://ffzy3.tv/api.php/provide/vod",
       "ext": "",
       "type": 1,
       "searchable": 1,
@@ -328,31 +392,46 @@
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 52
+      "indexs": 156
     },
     {
-      "key": "cfkua.wokaotianshi.eu.org_2",
-      "name": "暴风资源网采集接口",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://bfzyapi.com/api.php/provide/vod",
+      "key": "ffzy_tv",
+      "name": "非凡资源",
+      "api": "http://www.ffzy.tv/api.php/provide/vod",
+      "ext": "",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 0
+      "indexs": 130
     },
     {
-      "key": "haohuazy.com_2",
-      "name": "haohuazy.com",
-      "api": "https://haohuazy.com/api.php/provide/vod",
+      "key": "ryzyw_com",
+      "name": "如意资源 新版",
+      "api": "https://www.ryzyw.com/api.php/provide/vod",
+      "ext": "",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 0
+      "indexs": 211
+    },
+    {
+      "key": "bdzy2_com",
+      "name": "BD资源备用",
+      "api": "https://bdzy2.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 154
     },
     {
       "key": "huyaapi_com",
@@ -368,6 +447,31 @@
       "indexs": 132
     },
     {
+      "key": "lzzyapi_com",
+      "name": "量子资源 备用",
+      "api": "https://lzzyapi.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 187
+    },
+    {
+      "key": "haohuazy.com_2",
+      "name": "haohuazy.com",
+      "api": "https://haohuazy.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
       "key": "cfkua.wokaotianshi.eu.org_3",
       "name": "速播资源采集规则地址",
       "api": "https://cfkua.wokaotianshi.eu.org/https://subocj.com/api.php/provide/vod",
@@ -380,9 +484,9 @@
       "indexs": 0
     },
     {
-      "key": "api_changzhang_tv",
-      "name": "成长影视",
-      "api": "https://api.changzhang.tv/api.php/provide/vod",
+      "key": "yonghu_ffzyapi8_com",
+      "name": "非凡资源 备用3",
+      "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
       "ext": "",
       "type": 1,
       "searchable": 1,
@@ -390,7 +494,71 @@
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 200
+      "indexs": 190
+    },
+    {
+      "key": "api_ffzyapi_com",
+      "name": "api.ffzyapi.com",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 89
+    },
+    {
+      "key": "vod_7na7_com",
+      "name": "7NA影视",
+      "api": "https://vod.7na7.com/kapi.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 194
+    },
+    {
+      "key": "lzizy_net",
+      "name": "lzizy.net",
+      "api": "https://lzizy.net/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 52
+    },
+    {
+      "key": "huyazy.net",
+      "name": "huyazy.net",
+      "api": "https://huyazy.net/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
+      "key": "app7_555618_xyz",
+      "name": "555影视",
+      "api": "https://app7.555618.xyz/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 229
     },
     {
       "key": "dzzy_com",
@@ -406,6 +574,45 @@
       "indexs": 206
     },
     {
+      "key": "23_224_101_30",
+      "name": "IP影视资源",
+      "api": "http://23.224.101.30/api.php/provide/vod/",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 198
+    },
+    {
+      "key": "api_changzhang_tv",
+      "name": "成长影视",
+      "api": "https://api.changzhang.tv/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 200
+    },
+    {
+      "key": "cdn_dzzyapi_com",
+      "name": "大众资源",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 169
+    },
+    {
       "key": "haohuazy.com",
       "name": "🦁 豪华",
       "api": "https://www.haohuazy.com/api.php/provide/vod",
@@ -416,6 +623,31 @@
       "filterable": 1,
       "categories": [],
       "indexs": 32
+    },
+    {
+      "key": "api.yyzy-tv.vip_3",
+      "name": "👭优质资源👭",
+      "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
+      "key": "api_dyttcj_com",
+      "name": "电影天堂 采集",
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 201
     },
     {
       "key": "dyttzy_tv",
@@ -443,18 +675,6 @@
       "indexs": 0
     },
     {
-      "key": "api.yyzy-tv.vip_3",
-      "name": "👭优质资源👭",
-      "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 0
-    },
-    {
       "key": "subocj.com",
       "name": "天空影院",
       "api": "https://subocj.com/api.php/provide/vod/at/json",
@@ -465,84 +685,6 @@
       "filterable": 1,
       "categories": [],
       "indexs": 0
-    },
-    {
-      "key": "23_224_101_30",
-      "name": "IP影视资源",
-      "api": "http://23.224.101.30/api.php/provide/vod/",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 198
-    },
-    {
-      "key": "hhzyapi_com",
-      "name": "hhzyapi.com",
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 81
-    },
-    {
-      "key": "cdn_dzzyapi_com",
-      "name": "大众资源",
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 169
-    },
-    {
-      "key": "360zy_com",
-      "name": "360zy.com",
-      "api": "https://360zy.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 96
-    },
-    {
-      "key": "api_dyttcj_com",
-      "name": "电影天堂 采集",
-      "api": "https://api.dyttcj.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 201
-    },
-    {
-      "key": "360zyzz_com",
-      "name": "360zyzz.com",
-      "api": "https://360zyzz.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 97
     },
     {
       "key": "jisuzy1.com",
@@ -557,9 +699,9 @@
       "indexs": 0
     },
     {
-      "key": "huohuzy_com",
-      "name": "虎虎资源",
-      "api": "https://huohuzy.com/api.php/provide/vod/from/hhm3u8",
+      "key": "ikunzy_cc",
+      "name": "爱坤资源",
+      "api": "https://www.ikunzy.cc/api.php/provide/vod",
       "ext": "",
       "type": 1,
       "searchable": 1,
@@ -567,12 +709,12 @@
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 208
+      "indexs": 160
     },
     {
-      "key": "360zy_tv",
-      "name": "360资源 新版",
-      "api": "https://360zy.tv/api.php/provide/vod",
+      "key": "ys_huyal_com",
+      "name": "呼啦资源",
+      "api": "http://ys.huyal.com/api.php/provide/vod",
       "ext": "",
       "type": 1,
       "searchable": 1,
@@ -580,12 +722,12 @@
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 192
+      "indexs": 148
     },
     {
-      "key": "360zy_net",
-      "name": "360资源 备用2",
-      "api": "https://360zy.net/api.php/provide/vod",
+      "key": "ryzy1_tv",
+      "name": "如意资源 备用3",
+      "api": "https://ryzy1.tv/api.php/provide/vod",
       "ext": "",
       "type": 1,
       "searchable": 1,
@@ -593,58 +735,7 @@
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 217
-    },
-    {
-      "key": "huyazy.net",
-      "name": "huyazy.net",
-      "api": "https://huyazy.net/api.php/provide/vod",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 0
-    },
-    {
-      "key": "lebozy_com",
-      "name": "乐播资源 新版",
-      "api": "https://lebozy.com/api.php/provide/vod",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 222
-    },
-    {
-      "key": "dyttzy5_tv",
-      "name": "电影天堂资源",
-      "api": "http://dyttzy5.tv/api.php/provide/vod/from/dyttm3u8/at/m3u8",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 166
-    },
-    {
-      "key": "yonghu_ffzyapi8_com",
-      "name": "非凡资源 备用3",
-      "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
-      "ext": "",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 190
+      "indexs": 224
     },
     {
       "key": "dyttzy2_tv",
@@ -660,21 +751,9 @@
       "indexs": 218
     },
     {
-      "key": "api.yyzy-tv.vip",
-      "name": "优质 | 采集",
-      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 0
-    },
-    {
-      "key": "haohuaziyuan_com",
-      "name": "豪华资源 新版",
-      "api": "https://haohuaziyuan.com/api.php/provide/vod",
+      "key": "dyttzy5_tv",
+      "name": "电影天堂资源",
+      "api": "http://dyttzy5.tv/api.php/provide/vod/from/dyttm3u8/at/m3u8",
       "ext": "",
       "type": 1,
       "searchable": 1,
@@ -682,31 +761,20 @@
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 220
+      "indexs": 166
     },
     {
-      "key": "cfkua.wokaotianshi.eu.org_6",
-      "name": "**黑料资源网采集接口大全",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://www.heiliaozyapi.com/api.php/provide/vod",
+      "key": "bycj_rytvapi_com",
+      "name": "如意资源",
+      "api": "https://bycj.rytvapi.com/api.php/provide/vod",
+      "ext": "",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
       "filterable": 1,
       "categories": [],
-      "indexs": 0
-    },
-    {
-      "key": "www.jszy666.com",
-      "name": "极速",
-      "api": "http://www.jszy666.com/api.php/provide/vod/from/jsm3u8",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "categories": [],
-      "indexs": 0
+      "indexs": 185
     },
     {
       "key": "api_wsyzy_net",
@@ -722,6 +790,30 @@
       "indexs": 60
     },
     {
+      "key": "cfkua.wokaotianshi.eu.org_6",
+      "name": "**黑料资源网采集接口大全",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://www.heiliaozyapi.com/api.php/provide/vod",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
+      "key": "api.yyzy-tv.vip",
+      "name": "优质 | 采集",
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
+    },
+    {
       "key": "mujiziyuan00_com",
       "name": "木子资源",
       "api": "https://mujiziyuan00.com/api.php/provide/vod",
@@ -733,6 +825,31 @@
       "filterable": 1,
       "categories": [],
       "indexs": 210
+    },
+    {
+      "key": "suonizy_cc",
+      "name": "索尼资源 备用",
+      "api": "https://suonizy.cc/api.php/provide/vod",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 225
+    },
+    {
+      "key": "www.jszy666.com",
+      "name": "极速",
+      "api": "http://www.jszy666.com/api.php/provide/vod/from/jsm3u8",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 0
     },
     {
       "key": "cfkua.wokaotianshi.eu.org",
@@ -747,6 +864,19 @@
       "indexs": 0
     },
     {
+      "key": "dy_7772888_xyz",
+      "name": "777影视",
+      "api": "https://dy.7772888.xyz/api.php/tvbox",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 129
+    },
+    {
       "key": "zitv_cc",
       "name": "zitv.cc",
       "api": "http://zitv.cc/api.php/provide/vod",
@@ -758,6 +888,19 @@
       "filterable": 1,
       "categories": [],
       "indexs": 38
+    },
+    {
+      "key": "wjzyapi_com",
+      "name": "网聚资源",
+      "api": "https://wjzyapi.com/api.php/provide/vod/",
+      "ext": "",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "categories": [],
+      "indexs": 164
     }
   ],
   "lives": [
@@ -774,7 +917,7 @@
     "pushed": true,
     "remote_url": "https://raw.githubusercontent.com/Eddy6530/idx-mirror/main/m2/index.json",
     "live_verified": 132,
-    "site_count": 60,
+    "site_count": 71,
     "validated_increment_added": 84,
     "last_validated_batch": 30,
     "page4_validated_added": 10,
@@ -796,10 +939,13 @@
     "gist_url": "https://gist.githubusercontent.com/Eddy6530/7da33df817c1020b095233db679b92d4/raw/index.json",
     "stage": "verified-playable-fast",
     "source_site_count": 265,
-    "speed_limit_seconds": 8.0,
-    "verified_at": "2026-12-17T03:30:00+08:00",
-    "probe_rule": "list->detail->play field->first HLS/MP4 segment, headless direct",
+    "speed_limit_seconds": 9.0,
+    "verified_at": "2026-12-17T04:00:00+08:00",
+    "probe_rule": "list->detail->play field->first HLS/MP4 segment",
     "full_list_url": "https://gist.githubusercontent.com/Eddy6530/7da33df817c1020b095233db679b92d4/raw/index.full.json",
-    "note": "main entry keeps only fast verified sites; full 265 list kept as index.full.json"
+    "removed_after_recheck": [
+      "ikunzy_net"
+    ],
+    "rechecked_at": "2026-12-17T04:15:00+08:00"
   }
 }
