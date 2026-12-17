@@ -515,13 +515,13 @@
   {
    "name": "成人直播",
    "type": 0,
-   "url": "https://gh-proxy.com/https://gist.githubusercontent.com/Eddy6530/7da33df817c1020b095233db679b92d4/raw/live.m3u",
+   "url": "https://gist.githubusercontent.com/Eddy6530/7da33df817c1020b095233db679b92d4/raw/live.m3u",
    "group": "成人直播"
   },
   {
    "name": "成人直播 备用",
    "type": 0,
-   "url": "https://gist.githubusercontent.com/Eddy6530/7da33df817c1020b095233db679b92d4/raw/live.m3u",
+   "url": "https://gh-proxy.org/https://gist.githubusercontent.com/Eddy6530/7da33df817c1020b095233db679b92d4/raw/live.m3u",
    "group": "成人直播"
   }
  ],
