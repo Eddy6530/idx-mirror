@@ -527,7 +527,8 @@
  ],
  "_meta": {
   "home": "api_juliang_live",
-  "ordered_by": "T1 then cover-only then CF then partial then netdisk then nolist",
-  "site_count": 10
+  "ordered_by": "T10 best(non-CF,5/5,files+covers OK,bw) .. T50 netdisk .. T70 dead-play .. T90 dead-api",
+  "site_count": 10,
+  "demoted_needs_parser": []
  }
 }
