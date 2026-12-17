@@ -456,7 +456,7 @@
    "api": "https://ty.tyyszy5.com/api.php/provide/vod/json",
    "ext": "",
    "type": 1,
-   "searchable": 1,
+   "searchable": 2,
    "quickSearch": 1,
    "changeable": 1,
    "categories": [

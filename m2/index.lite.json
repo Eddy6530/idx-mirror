@@ -456,7 +456,7 @@
    "api": "https://ty.tyyszy5.com/api.php/provide/vod/json",
    "ext": "",
    "type": 1,
-   "searchable": 1,
+   "searchable": 2,
    "quickSearch": 1,
    "changeable": 1,
    "categories": [
@@ -1662,7 +1662,7 @@
    "name": "闪电资源",
    "api": "https://shandianzy.com/api.php/provide/vod?at=json",
    "type": 1,
-   "searchable": 1,
+   "searchable": 2,
    "quickSearch": 1,
    "changeable": 1,
    "categories": [
@@ -1788,7 +1788,7 @@
    "api": "https://yytv1.cc/api.php/provide/vod",
    "ext": "",
    "type": 1,
-   "searchable": 1,
+   "searchable": 2,
    "quickSearch": 1,
    "changeable": 1,
    "categories": [
@@ -2170,7 +2170,7 @@
    "api": "https://api.wsyzy.net/api.php/provide/vod",
    "ext": "",
    "type": 1,
-   "searchable": 1,
+   "searchable": 2,
    "quickSearch": 1,
    "changeable": 1,
    "categories": [
